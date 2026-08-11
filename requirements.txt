@@ -1,0 +1,11 @@
+streamlit
+langchain
+langchain-chroma
+langchain-huggingface
+langchain-ollama
+chromadb
+sentence-transformers
+torch
+torchvision
+pandas
+numpy
